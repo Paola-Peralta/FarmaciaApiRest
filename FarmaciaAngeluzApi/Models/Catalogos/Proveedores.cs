@@ -7,10 +7,11 @@ using System.Web;
 
 namespace FarmaciaAngeluzApi.Models
 {
+    [Table("proveedores_proveedores")]
     public class Proveedores
     {
         [Key]
-        public long Id { get; set; }
+        public long id { get; set; }
 
         [Required]
         public string codigo { get; set; }

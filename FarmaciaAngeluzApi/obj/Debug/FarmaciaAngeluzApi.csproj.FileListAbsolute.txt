@@ -93,3 +93,7 @@ C:\Users\Paola\source\repos\FarmaciaAngeluzApi\FarmaciaAngeluzApi\obj\Debug\Farm
 C:\Users\Paola\source\repos\FarmaciaAngeluzApi\FarmaciaAngeluzApi\obj\Debug\Farmacia.88FA0466.Up2Date
 C:\Users\Paola\source\repos\FarmaciaAngeluzApi\FarmaciaAngeluzApi\obj\Debug\FarmaciaAngeluzApi.dll
 C:\Users\Paola\source\repos\FarmaciaAngeluzApi\FarmaciaAngeluzApi\obj\Debug\FarmaciaAngeluzApi.pdb
+C:\Users\Paola\source\repos\FarmaciaAngeluzApi\FarmaciaAngeluzApi\bin\EntityFramework.dll
+C:\Users\Paola\source\repos\FarmaciaAngeluzApi\FarmaciaAngeluzApi\bin\EntityFramework.SqlServer.dll
+C:\Users\Paola\source\repos\FarmaciaAngeluzApi\FarmaciaAngeluzApi\bin\EntityFramework.xml
+C:\Users\Paola\source\repos\FarmaciaAngeluzApi\FarmaciaAngeluzApi\bin\EntityFramework.SqlServer.xml

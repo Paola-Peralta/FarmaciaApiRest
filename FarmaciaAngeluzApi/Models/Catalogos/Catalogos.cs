@@ -7,88 +7,18 @@ using System.Web;
 
 namespace FarmaciaAngeluzApi.Models
 {
+    [Table("catalogos_categoria")]
     public class Categoria
     {
         [Key]
-        public int Id { get; set; }
+        public long id { get; set; }
 
         [Required]
-        public string Codigo { get; set; }
+        public string codigo { get; set; }
 
         [Required]
-        public string Descripcion {  get; set; }
+        public string descripcion {  get; set; }
 
     }
 
-    public class UnidadMedida
-    {
-        [Key]
-        public int Id { get; set; }
-
-        [Required]
-        public string Codigo { get; set; }
-
-        [Required]
-        public string Descripcion { get; set; }
-
-    }
-
-    public class Presentacion
-    {
-        [Key]
-        public int Id { get; set; }
-
-        [Required]
-        public string Codigo { get; set; }
-
-        [Required]
-        public string Descripcion { get; set; }
-
-    }
-
-    public class Departamento
-    {
-        [Key]
-        public int Id { get; set; }
-
-        [Required]
-        public string Codigo { get; set; }
-
-        [Required]
-        public string Descripcion { get; set; }
-
-    }
-
-    public class Municipio
-    {
-        [Key]
-        public int Id { get; set; }
-
-        [Required]
-        public string Codigo { get; set; }
-
-        [Required]
-        public string Descripcion { get; set; }
-
-        [ForeignKey("Departamento")]
-        public int DepartamentoId { get; set; }
-        public virtual Departamento Departamento { get; set; }
-
-    }
-
-    public class Sucursal
-    {
-        [Key]
-        public int Id { get; set; }
-
-        [Required]
-        public string Codigo { get; set; }
-
-        [Required]
-        public string Descripcion { get; set; }
-
-        [ForeignKey("Municipio")]
-        public int MunicipioId { get; set; }
-        public virtual Municipio Municipio { get; set; }
-    }
 }

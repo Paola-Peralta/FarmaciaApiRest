@@ -1,30 +1,32 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
 using System.Linq;
 using System.Web;
 
 namespace FarmaciaAngeluzApi.Models
 {
+    [Table("clientes_clientes")]
     public class Clientes
     {
         [Key]
-        public int Id { get; set; }
+        public long id { get; set; }
 
         [Required]
-        public string Codigo { get; set; }
+        public string codigo { get; set; }
 
         [Required]
-        public string Nombre { get; set; }
+        public string nombres { get; set; }
 
         [Required]
-        public string PrimerApellido { get; set; }
+        public string primerApellido { get; set; }
 
-        public string SegundoApellido { get; set; }
+        public string segundoApellido { get; set; }
 
-        public string Direccion { get; set; }
+        public string direccion { get; set; }
 
-        public string Telefono { get; set;}
+        public string telefono { get; set;}
 
     }
 }

@@ -1,5 +1,7 @@
-﻿using System;
+﻿using FarmaciaAngeluzApi.Models;
+using System;
 using System.Collections.Generic;
+using System.Data.Entity;
 using System.Linq;
 using System.Web;
 using System.Web.Http;
@@ -23,7 +25,8 @@ namespace FarmaciaAngeluzApi
             // Rutas MVC
             RouteConfig.RegisterRoutes(RouteTable.Routes);
 
-            
+            Database.SetInitializer<FarmaciaContext>(null);
+
         }
     }
 }

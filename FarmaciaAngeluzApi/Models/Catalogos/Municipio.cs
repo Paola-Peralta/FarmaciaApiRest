@@ -1,4 +1,5 @@
-﻿using Newtonsoft.Json;
+﻿using FarmaciaAngeluzApi.Models.Catalogos;
+using Newtonsoft.Json;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
@@ -20,9 +21,14 @@ namespace FarmaciaAngeluzApi.Models
         [Required]
         public string descripcion { get; set; }
 
+
+
         [ForeignKey("Departamento")]
         public long departamento_id { get; set; }
         [JsonIgnore]
         public virtual Departamento Departamento { get; set; }
+
+        [JsonIgnore]
+        public virtual ICollection<Sucursal> Sucursal { get; set; }
     }
 }

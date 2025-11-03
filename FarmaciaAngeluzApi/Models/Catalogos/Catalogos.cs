@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Newtonsoft.Json;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
@@ -18,6 +19,9 @@ namespace FarmaciaAngeluzApi.Models
 
         [Required]
         public string descripcion {  get; set; }
+
+        [JsonIgnore]
+        public virtual ICollection<Productos> Productos { get; set; }
 
     }
 

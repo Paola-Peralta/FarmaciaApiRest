@@ -143,10 +143,16 @@
     <Compile Include="App_Start\WebApiConfig.cs" />
     <Compile Include="Controllers\CategoriasController.cs" />
     <Compile Include="Controllers\ClientesController.cs" />
+    <Compile Include="Controllers\DepartamentosController.cs" />
     <Compile Include="Controllers\HomeController.cs" />
+    <Compile Include="Controllers\MunicipiosController.cs" />
     <Compile Include="Controllers\PresentacionsController.cs" />
+    <Compile Include="Controllers\ProductosController.cs" />
     <Compile Include="Controllers\ProveedoresController.cs" />
     <Compile Include="Controllers\RedirectController.cs" />
+    <Compile Include="Controllers\SucursalController.cs" />
+    <Compile Include="Controllers\TipoComprasController.cs" />
+    <Compile Include="Controllers\TipoFacturasController.cs" />
     <Compile Include="Controllers\UnidadMedidasController.cs" />
     <Compile Include="Controllers\ValuesController.cs" />
     <Compile Include="Global.asax.cs">
@@ -166,6 +172,8 @@
     <Compile Include="Models\Catalogos\UnidadMedida.cs" />
     <Compile Include="Models\FarmaciaContext.cs" />
     <Compile Include="Models\Movimientos\Compras.cs" />
+    <Compile Include="Models\Movimientos\DetalleCompra.cs" />
+    <Compile Include="Models\Movimientos\DetalleFactura.cs" />
     <Compile Include="Models\Movimientos\Factura.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>

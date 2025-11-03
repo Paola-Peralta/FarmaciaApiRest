@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Newtonsoft.Json;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
@@ -7,35 +8,48 @@ using System.Web;
 
 namespace FarmaciaAngeluzApi.Models
 {
+    [Table("productos_producto")]
     public class Productos
     {
         [Key]
-        public int Id { get; set; }
+        public long id { get; set; }
 
         [Required]
-        public string CodigoProducto { get; set; }
+        public string codigoProducto { get; set; }
 
         [Required]
-        public string NombreProducto { get; set; }
+        public string nombreProducto { get; set; }
 
         [Required]
-        public int Cantidad { get; set; }
+        public int cantidad { get; set; }
 
         [Required]
-        public DateTime FechaVencimiento {  get; set; }
+        public DateTime fechaVencimiento {  get; set; }
 
-        public double Precio { get; set; }
+        public double precio { get; set; }
+
+        /// Categoria
 
         [ForeignKey("Categoria")]
-        public int CategoriaId { get; set; }
+        public long categoria_id { get; set; }
+
+        [JsonIgnore]
         public virtual Categoria Categoria { get; set; }
 
+        ///Unidad Medida
+
         [ForeignKey("UnidadMedida")]
-        public int UnidadMedidadId { get; set; }
-        public virtual UnidadMedida unidadMedida { get; set; }
+        public long medidas_id { get; set; }
+
+        [JsonIgnore]
+        public virtual UnidadMedida UnidadMedida { get; set; }
+
+        //Presentacion
 
         [ForeignKey("Presentacion")]
-        public int PresentacionId { get; set; }
-        public virtual Presentacion presentacion { get; set; }
+        public long presentaciones_id { get; set; }
+
+        [JsonIgnore]
+        public virtual Presentacion Presentacion { get; set; }
     }
 }

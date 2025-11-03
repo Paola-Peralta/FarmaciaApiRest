@@ -1,0 +1,130 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Paola\\source\\repos\\FarmaciaAngeluzApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4D7CB273-D02F-478C-BE6D-1981A6DC26F6}|FarmaciaAngeluzApi\\FarmaciaAngeluzApi.csproj|c:\\users\\paola\\source\\repos\\farmaciaangeluzapi\\farmaciaangeluzapi\\controllers\\redirectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D7CB273-D02F-478C-BE6D-1981A6DC26F6}|FarmaciaAngeluzApi\\FarmaciaAngeluzApi.csproj|solutionrelative:farmaciaangeluzapi\\controllers\\redirectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D7CB273-D02F-478C-BE6D-1981A6DC26F6}|FarmaciaAngeluzApi\\FarmaciaAngeluzApi.csproj|c:\\users\\paola\\source\\repos\\farmaciaangeluzapi\\farmaciaangeluzapi\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D7CB273-D02F-478C-BE6D-1981A6DC26F6}|FarmaciaAngeluzApi\\FarmaciaAngeluzApi.csproj|solutionrelative:farmaciaangeluzapi\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D7CB273-D02F-478C-BE6D-1981A6DC26F6}|FarmaciaAngeluzApi\\FarmaciaAngeluzApi.csproj|c:\\users\\paola\\source\\repos\\farmaciaangeluzapi\\farmaciaangeluzapi\\app_start\\bundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D7CB273-D02F-478C-BE6D-1981A6DC26F6}|FarmaciaAngeluzApi\\FarmaciaAngeluzApi.csproj|solutionrelative:farmaciaangeluzapi\\app_start\\bundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D7CB273-D02F-478C-BE6D-1981A6DC26F6}|FarmaciaAngeluzApi\\FarmaciaAngeluzApi.csproj|c:\\users\\paola\\source\\repos\\farmaciaangeluzapi\\farmaciaangeluzapi\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D7CB273-D02F-478C-BE6D-1981A6DC26F6}|FarmaciaAngeluzApi\\FarmaciaAngeluzApi.csproj|solutionrelative:farmaciaangeluzapi\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D7CB273-D02F-478C-BE6D-1981A6DC26F6}|FarmaciaAngeluzApi\\FarmaciaAngeluzApi.csproj|C:\\Users\\Paola\\source\\repos\\FarmaciaAngeluzApi\\farmaciaangeluzapi\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D7CB273-D02F-478C-BE6D-1981A6DC26F6}|FarmaciaAngeluzApi\\FarmaciaAngeluzApi.csproj|solutionrelative:farmaciaangeluzapi\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D7CB273-D02F-478C-BE6D-1981A6DC26F6}|FarmaciaAngeluzApi\\FarmaciaAngeluzApi.csproj|c:\\users\\paola\\source\\repos\\farmaciaangeluzapi\\farmaciaangeluzapi\\app_start\\swaggerconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D7CB273-D02F-478C-BE6D-1981A6DC26F6}|FarmaciaAngeluzApi\\FarmaciaAngeluzApi.csproj|solutionrelative:farmaciaangeluzapi\\app_start\\swaggerconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 411,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RedirectController.cs",
+              "DocumentMoniker": "C:\\Users\\Paola\\source\\repos\\FarmaciaAngeluzApi\\FarmaciaAngeluzApi\\Controllers\\RedirectController.cs",
+              "RelativeDocumentMoniker": "FarmaciaAngeluzApi\\Controllers\\RedirectController.cs",
+              "ToolTip": "C:\\Users\\Paola\\source\\repos\\FarmaciaAngeluzApi\\FarmaciaAngeluzApi\\Controllers\\RedirectController.cs",
+              "RelativeToolTip": "FarmaciaAngeluzApi\\Controllers\\RedirectController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T00:55:36.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WebApiConfig.cs",
+              "DocumentMoniker": "C:\\Users\\Paola\\source\\repos\\FarmaciaAngeluzApi\\FarmaciaAngeluzApi\\App_Start\\WebApiConfig.cs",
+              "RelativeDocumentMoniker": "FarmaciaAngeluzApi\\App_Start\\WebApiConfig.cs",
+              "ToolTip": "C:\\Users\\Paola\\source\\repos\\FarmaciaAngeluzApi\\FarmaciaAngeluzApi\\App_Start\\WebApiConfig.cs",
+              "RelativeToolTip": "FarmaciaAngeluzApi\\App_Start\\WebApiConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T00:32:33.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BundleConfig.cs",
+              "DocumentMoniker": "C:\\Users\\Paola\\source\\repos\\FarmaciaAngeluzApi\\FarmaciaAngeluzApi\\App_Start\\BundleConfig.cs",
+              "RelativeDocumentMoniker": "FarmaciaAngeluzApi\\App_Start\\BundleConfig.cs",
+              "ToolTip": "C:\\Users\\Paola\\source\\repos\\FarmaciaAngeluzApi\\FarmaciaAngeluzApi\\App_Start\\BundleConfig.cs",
+              "RelativeToolTip": "FarmaciaAngeluzApi\\App_Start\\BundleConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T23:52:49.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "C:\\Users\\Paola\\source\\repos\\FarmaciaAngeluzApi\\FarmaciaAngeluzApi\\Global.asax.cs",
+              "RelativeDocumentMoniker": "FarmaciaAngeluzApi\\Global.asax.cs",
+              "ToolTip": "C:\\Users\\Paola\\source\\repos\\FarmaciaAngeluzApi\\FarmaciaAngeluzApi\\Global.asax.cs",
+              "RelativeToolTip": "FarmaciaAngeluzApi\\Global.asax.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T23:54:40.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "C:\\Users\\Paola\\source\\repos\\FarmaciaAngeluzApi\\FarmaciaAngeluzApi\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "FarmaciaAngeluzApi\\App_Start\\RouteConfig.cs",
+              "ToolTip": "C:\\Users\\Paola\\source\\repos\\FarmaciaAngeluzApi\\FarmaciaAngeluzApi\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "FarmaciaAngeluzApi\\App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T00:47:30.823Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SwaggerConfig.cs",
+              "DocumentMoniker": "C:\\Users\\Paola\\source\\repos\\FarmaciaAngeluzApi\\FarmaciaAngeluzApi\\App_Start\\SwaggerConfig.cs",
+              "RelativeDocumentMoniker": "FarmaciaAngeluzApi\\App_Start\\SwaggerConfig.cs",
+              "ToolTip": "C:\\Users\\Paola\\source\\repos\\FarmaciaAngeluzApi\\FarmaciaAngeluzApi\\App_Start\\SwaggerConfig.cs",
+              "RelativeToolTip": "FarmaciaAngeluzApi\\App_Start\\SwaggerConfig.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T00:27:36.879Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
